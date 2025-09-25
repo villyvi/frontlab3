@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Пилипчук Вікторія, ІО-32, КПІ, Лабораторна робота 3, верстка, HTML, CSS">
+    <meta name="description" content="Лабораторна робота №3 з дисципліни 'Веб-технології'. Блочна верстка макету сайту за допомогою float та flex.">
+    <title>ІО-32 Пилипчук Вікторія. Лабораторна робота №3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h2>ІО-32 Пилипчук Вікторія</h2>
+        <p><strong>Лабораторна робота №3</strong></p>
+        <p>Тема: «Блочна верстка макету сайту за допомогою HTML і CSS»</p>
+    </header>
+
+    <main>
+        <!-- Варіант 1 – Float -->
+        <section class="lab">
+            <h2>Варіант 1 – Float</h2>
+            <div class="container float">
+                <header class="block">
+                    <img src="images/top.png" alt="Верхній блок">
+                </header>
+                <div class="content">
+                    <div class="left">Text</div>
+                    <div class="right">Text</div>
+                </div>
+                <footer class="block">
+                    <img src="images/bottom.png" alt="Нижній блок">
+                </footer>
+            </div>
+        </section>
+
+        <!-- Варіант 2 – Flex -->
+        <section class="lab">
+            <h2>Варіант 2 – Flex</h2>
+            <div class="container flex">
+                <div class="header">
+                    <img src="images/top.png" alt="Верхнє зображення">
+                </div>
+                <div class="content">
+                    <div class="left">Text</div>
+                    <div class="right">Text</div>
+                </div>
+                <div class="footer">
+                    <img src="images/bottom.png" alt="Нижнє зображення">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
